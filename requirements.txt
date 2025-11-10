@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+*.zip
+*.csv
+*.json
+*.parquet
+*.gz
+*.h5
+*.log
+.DS_Store
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+env.bak/
+env/
+
+# Kaggle
+kaggle.json
+kaggle/
+*.zip
+*.tar.gz
+*.7z
+
+# Spark / Java cache
+metastore_db/
+derby.log/
+spark-warehouse/
